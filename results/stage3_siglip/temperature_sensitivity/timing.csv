@@ -1,0 +1,10 @@
+backbone,item,seconds,note
+siglip-b16-tlearned,model_load,14.06,google/siglip-base-patch16-224
+siglip-b16-tlearned,features_test_cifar100,12.71,2000 images
+siglip-b16-tlearned,features_pool_cifar100,30.34,6400 images
+siglip-b16-tlearned,encoder_ms_per_image_cifar100,16.951,batch 1
+siglip-b16-tlearned,adapter_ms_per_image_cifar100,0.1868,1600 support
+siglip-b16-tlearned,features_test_eurosat,10.07,2000 images
+siglip-b16-tlearned,features_pool_eurosat,3.24,640 images
+siglip-b16-tlearned,encoder_ms_per_image_eurosat,18.956,batch 1
+siglip-b16-tlearned,adapter_ms_per_image_eurosat,0.0464,160 support

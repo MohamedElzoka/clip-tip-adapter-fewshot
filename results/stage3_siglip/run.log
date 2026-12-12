@@ -1,0 +1,53 @@
+[{"stream_name":"stdout","time":35.503540423,"data":"SMOKE ['all']\n"}
+,{"stream_name":"stdout","time":35.550562643,"data":"env {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"torchvision\": \"0.26.0+cu130\", \"transformers\": \"5.20.2\", \"device\": \"cuda\", \"gpu\": \"Tesla T4\", \"backbones\": {\"siglip-b16\": \"google/siglip-base-patch16-224\"}, \"datasets\": [\"eurosat\", \"dtd\", \"pets\", \"cifar100\", \"gtsrb\"], \"shots\": [1, 2, 4, 8, 16, 32], \"seeds\": [0, 1, 2, 3, 4, 5], \"pool_max\": 64, \"n_test_max\": 2000, \"beta\": 5.5, \"alpha\": 1.0, \"ft_epochs\": 20, \"templates\": 10, \"methods\": [\"zeroshot_t10\", \"zeroshot_t1\", \"tip_adapter\", \"tip_adapter_f\", \"linear_probe\", \"knn_cosine\"], \"started\": \"2026-12-12 11:57:42\"}\n"}
+,{"stream_name":"stdout","time":35.550598957,"data":"=== backbone siglip-b16 (google/siglip-base-patch16-224) on ['eurosat', 'dtd', 'pets', 'cifar100', 'gtsrb']\n"}
+,{"stream_name":"stderr","time":35.844338401,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.881969707,"data":"[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.\n"}
+,{"stream_name":"stderr","time":35.881993647,"data":"[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.\n"}
+,{"stream_name":"stdout","time":44.268610686,"data":"  family siglip, similarity temperature 100.0\n"}
+,{"stream_name":"stdout","time":44.268648338,"data":"  model loaded in 8.7s, projection dim 768\n"}
+,{"stream_name":"stdout","time":49.769099123,"data":"== siglip-b16/eurosat: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":64.200968777,"data":"  extracted 2000 images in 14.4s (139 img/s) siglip-b16/eurosat test\n"}
+,{"stream_name":"stdout","time":67.530871175,"data":"  extracted 640 images in 3.3s (192 img/s) siglip-b16/eurosat pool\n"}
+,{"stream_name":"stdout","time":84.679565408,"data":"wrote /kaggle/working/predictions/predictions_siglip-b16_eurosat.csv.gz (292000 rows)\n"}
+,{"stream_name":"stdout","time":84.690763087,"data":"wrote /kaggle/working/summary_all.csv (146 rows)\n"}
+,{"stream_name":"stdout","time":84.690816902,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":84.690824491,"data":"-- siglip-b16/eurosat done in 40.4s\n"}
+,{"stream_name":"stdout","time":137.15121344,"data":"== siglip-b16/dtd: classes=47 test=1880 pool=1880\n"}
+,{"stream_name":"stdout","time":155.458519177,"data":"  extracted 1880 images in 18.3s (103 img/s) siglip-b16/dtd test\n"}
+,{"stream_name":"stdout","time":175.001997505,"data":"  extracted 1880 images in 19.5s (96 img/s) siglip-b16/dtd pool\n"}
+,{"stream_name":"stdout","time":217.518630706,"data":"wrote /kaggle/working/predictions/predictions_siglip-b16_dtd.csv.gz (274480 rows)\n"}
+,{"stream_name":"stdout","time":217.530313711,"data":"wrote /kaggle/working/summary_all.csv (292 rows)\n"}
+,{"stream_name":"stdout","time":217.530622619,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":217.530634146,"data":"-- siglip-b16/dtd done in 132.8s\n"}
+,{"stream_name":"stdout","time":254.248378972,"data":"== siglip-b16/pets: classes=37 test=2000 pool=2368\n"}
+,{"stream_name":"stdout","time":276.683022652,"data":"  extracted 2000 images in 22.4s (89 img/s) siglip-b16/pets test\n"}
+,{"stream_name":"stdout","time":299.295266164,"data":"  extracted 2368 images in 22.6s (105 img/s) siglip-b16/pets pool\n"}
+,{"stream_name":"stdout","time":331.909340825,"data":"wrote /kaggle/working/predictions/predictions_siglip-b16_pets.csv.gz (292000 rows)\n"}
+,{"stream_name":"stdout","time":331.922898264,"data":"wrote /kaggle/working/summary_all.csv (438 rows)\n"}
+,{"stream_name":"stdout","time":331.923178609,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":331.923193888,"data":"-- siglip-b16/pets done in 114.4s\n"}
+,{"stream_name":"stdout","time":889.051561084,"data":"== siglip-b16/cifar100: classes=100 test=2000 pool=6400\n"}
+,{"stream_name":"stdout","time":897.79930312,"data":"  extracted 2000 images in 8.7s (229 img/s) siglip-b16/cifar100 test\n"}
+,{"stream_name":"stdout","time":925.845959248,"data":"  extracted 6400 images in 28.0s (228 img/s) siglip-b16/cifar100 pool\n"}
+,{"stream_name":"stdout","time":1025.283558953,"data":"wrote /kaggle/working/predictions/predictions_siglip-b16_cifar100.csv.gz (292000 rows)\n"}
+,{"stream_name":"stdout","time":1025.298101764,"data":"wrote /kaggle/working/summary_all.csv (584 rows)\n"}
+,{"stream_name":"stdout","time":1025.298369183,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":1025.298384371,"data":"-- siglip-b16/cifar100 done in 693.4s\n"}
+,{"stream_name":"stdout","time":1130.468674741,"data":"== siglip-b16/gtsrb: classes=43 test=2000 pool=2752\n"}
+,{"stream_name":"stdout","time":1139.650825118,"data":"  extracted 2000 images in 9.2s (218 img/s) siglip-b16/gtsrb test\n"}
+,{"stream_name":"stdout","time":1152.441919656,"data":"  extracted 2752 images in 12.8s (215 img/s) siglip-b16/gtsrb pool\n"}
+,{"stream_name":"stdout","time":1193.380601547,"data":"wrote /kaggle/working/predictions/predictions_siglip-b16_gtsrb.csv.gz (292000 rows)\n"}
+,{"stream_name":"stdout","time":1193.395797416,"data":"wrote /kaggle/working/summary_all.csv (730 rows)\n"}
+,{"stream_name":"stdout","time":1193.396061256,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":1193.396073542,"data":"-- siglip-b16/gtsrb done in 168.1s\n"}
+,{"stream_name":"stdout","time":1193.449229347,"data":"wrote /kaggle/working/summary_all.csv (730 rows)\n"}
+,{"stream_name":"stdout","time":1193.449390419,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":1193.44967551,"data":"ALL DONE in 1159.7s\n"}
+,{"stream_name":"stderr","time":1201.252864708,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1201.252893093,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1201.475540509,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1201.47556692,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1202.247826185,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1203.370945596,"data":"[NbConvertApp] Writing 454101 bytes to __results__.html\n"}
+]

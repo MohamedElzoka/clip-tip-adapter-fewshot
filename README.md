@@ -8,8 +8,9 @@ another paper or filled in by hand.
 
 Competition team: TEAM-003. Research track: Multimodal AI and vision-language models.
 
-**This file describes the stage-2 study, and it is the only set of numbers that should be
-cited. The earlier pool-16 and pool-32 runs that this repository used to report are superseded.**
+**Sections up to "Stage 3" describe the stage-2 study, and those are the numbers to cite for CLIP.
+Stage 3 adds a second encoder (SigLIP) under the same protocol, and it is the section to cite for
+that claim. The earlier pool-16 and pool-32 runs that this repository used to report are superseded.**
 They are kept under `results/stage1_superseded/` for the record only: their support pool was
 capped at 16 or 32 images per class, which forced the 16-shot cells to be a single deterministic
 draw, and they covered five datasets and one backbone. Do not mix their numbers with these.
@@ -184,6 +185,76 @@ Mean over the eight datasets that support 16 shots.
 Feature extraction is a small part of the total: 190 s for B/32, 270 s for B/16 and 188 s for
 L/14 across all datasets. The sweep and the fine-tuning epochs dominate.
 
+## Stage 3: the same protocol on a second encoder (SigLIP)
+
+The stage-2 conclusions are about CLIP. To test whether they survive a different pre-training
+family, the same protocol was run on `google/siglip-base-patch16-224` (ViT-B/16, 768-dim joint
+embedding, SigLIP's own preprocessing and 64-token text length), on five datasets, six seeds,
+shots 1 to 32, with no CoOp and no ablations. CoOp was left out because the crossover claim is
+already made on CLIP; the question here is the ordering of the cheap rules and the
+zero-shot-to-gain relationship.
+
+| dataset | zero-shot | Tip-Adapter 16 | Tip-Adapter-F 1 | Tip-Adapter-F 16 | Tip-Adapter-F 32 | linear probe 16 | kNN 16 |
+|---|---|---|---|---|---|---|---|
+| eurosat | 41.10 ± 0.00 | 66.10 ± 1.09 | 44.26 ± 0.94 | 84.83 ± 0.97 | 89.41 ± 0.54 | 81.17 ± 1.40 | 78.62 ± 2.08 |
+| dtd | 64.26 ± 0.00 | 68.73 ± 0.33 | 64.70 ± 0.17 | 76.05 ± 0.43 | 81.89 ± 0.33 | 72.50 ± 0.56 | 68.16 ± 0.51 |
+| pets | 91.80 ± 0.00 | 94.23 ± 0.33 | 92.51 ± 0.25 | 94.56 ± 0.30 | 94.65 ± 0.23 | 90.46 ± 0.90 | 86.47 ± 1.10 |
+| cifar100 | 72.70 ± 0.00 | 75.09 ± 0.34 | 73.08 ± 0.12 | 77.84 ± 0.39 | 78.93 ± 0.21 | 68.62 ± 0.69 | 64.08 ± 0.65 |
+| gtsrb | 42.05 ± 0.00 | 58.94 ± 1.35 | 43.99 ± 0.66 | 71.39 ± 0.98 | 79.29 ± 0.26 | 61.78 ± 1.53 | 60.46 ± 1.25 |
+
+Means over the five datasets, all six seeds: Tip-Adapter 72.62 at 16 shots and 76.19 at 32,
+Tip-Adapter-F 80.93 and 84.83, linear probe 74.91 and 79.23, kNN 71.56 and 76.56.
+
+What replicates and what does not:
+
+- The ordering replicates: Tip-Adapter-F is the best of the four cheap rules on 5 of 5 datasets
+  at 8, 16 and 32 shots, and on 4 of 5 at 2 and 4 shots.
+- On SigLIP the training-free cache does **not** beat a linear probe (74.91 against 72.62 at 16
+  shots), while the fitted cache does at both 16 and 32 shots. That is a difference from CLIP and
+  it is reported as one.
+- The zero-shot-to-gain relationship holds in direction. Gain from zero-shot to Tip-Adapter-F at
+  16 shots: EuroSAT +43.73, GTSRB +29.34, DTD +11.79, CIFAR-100 +5.14, Pet +2.76. In-sample
+  correlation r = -0.9125, leave-one-dataset-out out-of-sample R2 = 0.3571 on five datasets, against
+  0.547 on eight with CLIP. The shape replicates, the predictive fit is weaker and rests on five
+  points.
+- 119 of 150 paired comparisons are significant after Holm correction.
+
+The test split is not assumed to match: the saved per-image labels of this run were compared
+against the CLIP stage-2 run for all five datasets and are identical, so both families were
+scored on exactly the same images in the same order.
+
+### Temperature sensitivity
+
+The main sweep applies a fixed cosine temperature of 100 to both families, so the adapters are
+compared under identical settings. SigLIP has its own learned logit scale, exp(logit_scale) =
+117.33, and the sensitivity run repeats CIFAR-100 and EuroSAT with that value instead, three
+seeds, shots 1/4/16/32.
+
+| dataset | method | shots | fixed T=100 | learned T=117.33 | delta |
+|---|---|---|---|---|---|
+| cifar100 | tip_adapter | 1 | 73.18 | 73.15 | -0.03 |
+| cifar100 | tip_adapter | 4 | 73.77 | 73.60 | -0.17 |
+| cifar100 | tip_adapter | 16 | 75.08 | 75.17 | +0.08 |
+| cifar100 | tip_adapter | 32 | 75.35 | 75.50 | +0.15 |
+| cifar100 | tip_adapter_f | 1 | 73.15 | 73.08 | -0.07 |
+| cifar100 | tip_adapter_f | 4 | 75.32 | 75.25 | -0.07 |
+| cifar100 | tip_adapter_f | 16 | 77.87 | 77.75 | -0.12 |
+| cifar100 | tip_adapter_f | 32 | 78.90 | 79.05 | +0.15 |
+| eurosat | tip_adapter | 1 | 43.43 | 42.97 | -0.47 |
+| eurosat | tip_adapter | 4 | 50.70 | 49.65 | -1.05 |
+| eurosat | tip_adapter | 16 | 66.37 | 64.33 | -2.03 |
+| eurosat | tip_adapter | 32 | 73.28 | 72.28 | -1.00 |
+| eurosat | tip_adapter_f | 1 | 44.28 | 43.73 | -0.55 |
+| eurosat | tip_adapter_f | 4 | 57.18 | 55.02 | -2.17 |
+| eurosat | tip_adapter_f | 16 | 84.75 | 84.10 | -0.65 |
+| eurosat | tip_adapter_f | 32 | 89.43 | 89.22 | -0.22 |
+
+Zero-shot, linear probe and kNN are identical to the last digit between the two runs, which is
+what should happen: argmax is invariant to a positive temperature and the probe and kNN never see
+the text logits. The adapters move by at most 2.17 points and the ordering does not change, so
+the fixed-100 choice is not load-bearing for the paper's conclusions. The learned scale is close
+to 100, so this is a mild check, not a test of a very different temperature regime.
+
 ## Two defects found and fixed during this stage
 
 Both were caught by comparing the run against itself, not by trusting it:
@@ -225,5 +296,8 @@ records the exact library versions, GPU and start time of the reported run.
 - `results/stage2/stats/tests_mcnemar.csv`, `tests_bootstrap.csv`, `tests_holm.csv` - paired tests
 - `results/stage2/stats/lodo_vit-b32.csv`, `lodo_vit-b16.csv` - leave-one-dataset-out regressions
 - `results/stage2/predictions/` - per-image predictions, gzipped, one file per backbone and dataset
+- `code/experiment_siglip.py` - the stage-3 SigLIP script
+- `results/stage3_siglip/` - stage-3 summary, timing, env, run log, `stats/`, `predictions/`,
+  and `temperature_sensitivity/` with its own predictions and statistics
 - `code/stage1/clip_fewshot_experiment.py`, `results/stage1_superseded/`, `notebooks/stage1/` -
   the superseded earlier runs, kept for the record

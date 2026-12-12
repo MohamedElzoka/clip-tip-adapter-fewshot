@@ -1,0 +1,22 @@
+backbone,item,seconds,note
+siglip-b16,model_load,8.72,google/siglip-base-patch16-224
+siglip-b16,features_test_eurosat,14.43,2000 images
+siglip-b16,features_pool_eurosat,3.33,640 images
+siglip-b16,encoder_ms_per_image_eurosat,19.296,batch 1
+siglip-b16,adapter_ms_per_image_eurosat,0.0745,160 support
+siglip-b16,features_test_dtd,18.31,1880 images
+siglip-b16,features_pool_dtd,19.54,1880 images
+siglip-b16,encoder_ms_per_image_dtd,20.677,batch 1
+siglip-b16,adapter_ms_per_image_dtd,0.1071,752 support
+siglip-b16,features_test_pets,22.43,2000 images
+siglip-b16,features_pool_pets,22.61,2368 images
+siglip-b16,encoder_ms_per_image_pets,17.597,batch 1
+siglip-b16,adapter_ms_per_image_pets,0.0806,592 support
+siglip-b16,features_test_cifar100,8.75,2000 images
+siglip-b16,features_pool_cifar100,28.05,6400 images
+siglip-b16,encoder_ms_per_image_cifar100,17.158,batch 1
+siglip-b16,adapter_ms_per_image_cifar100,0.1694,1600 support
+siglip-b16,features_test_gtsrb,9.18,2000 images
+siglip-b16,features_pool_gtsrb,12.79,2752 images
+siglip-b16,encoder_ms_per_image_gtsrb,18.09,batch 1
+siglip-b16,adapter_ms_per_image_gtsrb,0.1296,688 support
