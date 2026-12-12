@@ -1,0 +1,272 @@
+[{"stream_name":"stdout","time":37.113719711,"data":"SMOKE ['all']\n"}
+,{"stream_name":"stdout","time":37.154561486,"data":"env {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"torchvision\": \"0.26.0+cu130\", \"transformers\": \"5.20.2\", \"device\": \"cuda\", \"gpu\": \"Tesla T4\", \"shots\": [1, 2, 4, 8, 16, 32], \"seeds\": [0, 1, 2, 3, 4, 5], \"pool_max\": 64, \"n_test_max\": 2000, \"beta\": 5.5, \"alpha\": 1.0, \"ft_epochs\": 20, \"templates\": 10, \"started\": \"2026-12-12 03:01:45\"}\n"}
+,{"stream_name":"stdout","time":37.154590112,"data":"=== backbone vit-b32 (openai/clip-vit-base-patch32) on ['cifar10', 'cifar100', 'dtd', 'eurosat', 'pets', 'flowers102', 'caltech101', 'gtsrb', 'imagenette']\n"}
+,{"stream_name":"stderr","time":37.387687231,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":45.135694768,"data":"  model loaded in 8.0s, projection dim 512\n"}
+,{"stream_name":"stdout","time":1409.554903358,"data":"== vit-b32/cifar10: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":1419.403478983,"data":"  extracted 2000 images in 9.8s (203 img/s) vit-b32/cifar10 test\n"}
+,{"stream_name":"stdout","time":1421.002433057,"data":"  extracted 640 images in 1.6s (400 img/s) vit-b32/cifar10 pool\n"}
+,{"stream_name":"stdout","time":1492.832494889,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_cifar10.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":1492.854373633,"data":"wrote /kaggle/working/summary_all.csv (254 rows)\n"}
+,{"stream_name":"stdout","time":1492.854550205,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":1492.854564817,"data":"-- vit-b32/cifar10 done in 1447.7s\n"}
+,{"stream_name":"stdout","time":2901.200550338,"data":"== vit-b32/cifar100: classes=100 test=2000 pool=6400\n"}
+,{"stream_name":"stdout","time":2906.022198981,"data":"  extracted 2000 images in 4.8s (415 img/s) vit-b32/cifar100 test\n"}
+,{"stream_name":"stdout","time":2921.227522424,"data":"  extracted 6400 images in 15.2s (421 img/s) vit-b32/cifar100 pool\n"}
+,{"stream_name":"stdout","time":3383.236199932,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_cifar100.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":3383.257097699,"data":"wrote /kaggle/working/summary_all.csv (508 rows)\n"}
+,{"stream_name":"stdout","time":3383.257351963,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":3383.257369553,"data":"-- vit-b32/cifar100 done in 1890.4s\n"}
+,{"stream_name":"stdout","time":3405.175011954,"data":"== vit-b32/dtd: classes=47 test=1880 pool=1880\n"}
+,{"stream_name":"stdout","time":3419.272792297,"data":"  extracted 1880 images in 14.1s (133 img/s) vit-b32/dtd test\n"}
+,{"stream_name":"stdout","time":3433.156369938,"data":"  extracted 1880 images in 13.9s (135 img/s) vit-b32/dtd pool\n"}
+,{"stream_name":"stdout","time":3651.686366727,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_dtd.csv.gz (477520 rows)\n"}
+,{"stream_name":"stdout","time":3651.707466004,"data":"wrote /kaggle/working/summary_all.csv (762 rows)\n"}
+,{"stream_name":"stdout","time":3651.707742031,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":3651.707756473,"data":"-- vit-b32/dtd done in 268.5s\n"}
+,{"stream_name":"stdout","time":3656.393952997,"data":"== vit-b32/eurosat: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":3661.652151078,"data":"  extracted 2000 images in 5.3s (380 img/s) vit-b32/eurosat test\n"}
+,{"stream_name":"stdout","time":3663.33229642,"data":"  extracted 640 images in 1.7s (381 img/s) vit-b32/eurosat pool\n"}
+,{"stream_name":"stdout","time":3731.942913816,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_eurosat.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":3731.96678095,"data":"wrote /kaggle/working/summary_all.csv (1016 rows)\n"}
+,{"stream_name":"stdout","time":3731.967153758,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":3731.96717318,"data":"-- vit-b32/eurosat done in 80.3s\n"}
+,{"stream_name":"stdout","time":3765.276431005,"data":"== vit-b32/pets: classes=37 test=2000 pool=2368\n"}
+,{"stream_name":"stdout","time":3780.120484748,"data":"  extracted 2000 images in 14.8s (135 img/s) vit-b32/pets test\n"}
+,{"stream_name":"stdout","time":3796.048444664,"data":"  extracted 2368 images in 15.9s (149 img/s) vit-b32/pets pool\n"}
+,{"stream_name":"stdout","time":3976.201877261,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_pets.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":3976.228379304,"data":"wrote /kaggle/working/summary_all.csv (1270 rows)\n"}
+,{"stream_name":"stdout","time":3976.228732814,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":3976.228746057,"data":"-- vit-b32/pets done in 244.3s\n"}
+,{"stream_name":"stdout","time":3994.44016408,"data":"flowers102: using embedded official names, e.g. ['pink primrose', 'hard-leaved pocket orchid', 'canterbury bells']\n"}
+,{"stream_name":"stdout","time":3994.448335874,"data":"== vit-b32/flowers102: classes=102 test=2000 pool=1020\n"}
+,{"stream_name":"stdout","time":4010.934460934,"data":"  extracted 2000 images in 16.5s (121 img/s) vit-b32/flowers102 test\n"}
+,{"stream_name":"stdout","time":4020.065493192,"data":"  extracted 1020 images in 9.1s (112 img/s) vit-b32/flowers102 pool\n"}
+,{"stream_name":"stdout","time":4040.066218766,"data":"SKIP incomplete support flowers102 16 0\n"}
+,{"stream_name":"stdout","time":4040.066280217,"data":"SKIP incomplete support flowers102 16 1\n"}
+,{"stream_name":"stdout","time":4040.0662866,"data":"SKIP incomplete support flowers102 16 2\n"}
+,{"stream_name":"stdout","time":4040.06629115,"data":"SKIP incomplete support flowers102 16 3\n"}
+,{"stream_name":"stdout","time":4040.066313046,"data":"SKIP incomplete support flowers102 16 4\n"}
+,{"stream_name":"stdout","time":4040.066316985,"data":"SKIP incomplete support flowers102 16 5\n"}
+,{"stream_name":"stdout","time":4040.066321028,"data":"SKIP incomplete support flowers102 32 0\n"}
+,{"stream_name":"stdout","time":4040.066324968,"data":"SKIP incomplete support flowers102 32 1\n"}
+,{"stream_name":"stdout","time":4040.06632912,"data":"SKIP incomplete support flowers102 32 2\n"}
+,{"stream_name":"stdout","time":4040.066333167,"data":"SKIP incomplete support flowers102 32 3\n"}
+,{"stream_name":"stdout","time":4040.066337251,"data":"SKIP incomplete support flowers102 32 4\n"}
+,{"stream_name":"stdout","time":4040.066341185,"data":"SKIP incomplete support flowers102 32 5\n"}
+,{"stream_name":"stdout","time":4291.792142311,"data":"SKIP coop incomplete support flowers102 16 0\n"}
+,{"stream_name":"stdout","time":4291.792255774,"data":"SKIP coop incomplete support flowers102 16 1\n"}
+,{"stream_name":"stdout","time":4291.792260164,"data":"SKIP coop incomplete support flowers102 16 2\n"}
+,{"stream_name":"stdout","time":4291.792263182,"data":"SKIP coop incomplete support flowers102 16 3\n"}
+,{"stream_name":"stdout","time":4291.792266123,"data":"SKIP coop incomplete support flowers102 16 4\n"}
+,{"stream_name":"stdout","time":4291.792269003,"data":"SKIP coop incomplete support flowers102 16 5\n"}
+,{"stream_name":"stdout","time":4291.792271912,"data":"SKIP coop incomplete support flowers102 32 0\n"}
+,{"stream_name":"stdout","time":4291.792275804,"data":"SKIP coop incomplete support flowers102 32 1\n"}
+,{"stream_name":"stdout","time":4291.792319169,"data":"SKIP coop incomplete support flowers102 32 2\n"}
+,{"stream_name":"stdout","time":4291.792323096,"data":"SKIP coop incomplete support flowers102 32 3\n"}
+,{"stream_name":"stdout","time":4291.792326443,"data":"SKIP coop incomplete support flowers102 32 4\n"}
+,{"stream_name":"stdout","time":4291.792329702,"data":"SKIP coop incomplete support flowers102 32 5\n"}
+,{"stream_name":"stdout","time":4291.792333372,"data":"SKIP ablations: support per class \u003c 16 flowers102 0\n"}
+,{"stream_name":"stdout","time":4291.792336865,"data":"SKIP ablations: support per class \u003c 16 flowers102 1\n"}
+,{"stream_name":"stdout","time":4291.792340157,"data":"SKIP ablations: support per class \u003c 16 flowers102 2\n"}
+,{"stream_name":"stdout","time":4291.79235224,"data":"SKIP ablations: support per class \u003c 16 flowers102 3\n"}
+,{"stream_name":"stdout","time":4291.792355206,"data":"SKIP ablations: support per class \u003c 16 flowers102 4\n"}
+,{"stream_name":"stdout","time":4291.792357394,"data":"SKIP ablations: support per class \u003c 16 flowers102 5\n"}
+,{"stream_name":"stdout","time":4291.792359675,"data":"SKIP pool ablation flowers102 16 0\n"}
+,{"stream_name":"stdout","time":4291.792361826,"data":"SKIP pool ablation flowers102 16 1\n"}
+,{"stream_name":"stdout","time":4291.792363954,"data":"SKIP pool ablation flowers102 16 2\n"}
+,{"stream_name":"stdout","time":4291.792366068,"data":"SKIP pool ablation flowers102 16 3\n"}
+,{"stream_name":"stdout","time":4291.792368226,"data":"SKIP pool ablation flowers102 16 4\n"}
+,{"stream_name":"stdout","time":4291.792377416,"data":"SKIP pool ablation flowers102 16 5\n"}
+,{"stream_name":"stdout","time":4291.792379965,"data":"SKIP pool ablation flowers102 32 0\n"}
+,{"stream_name":"stdout","time":4291.79239597,"data":"SKIP pool ablation flowers102 32 1\n"}
+,{"stream_name":"stdout","time":4291.792399786,"data":"SKIP pool ablation flowers102 32 2\n"}
+,{"stream_name":"stdout","time":4291.792403502,"data":"SKIP pool ablation flowers102 32 3\n"}
+,{"stream_name":"stdout","time":4291.792407185,"data":"SKIP pool ablation flowers102 32 4\n"}
+,{"stream_name":"stdout","time":4291.792411043,"data":"SKIP pool ablation flowers102 32 5\n"}
+,{"stream_name":"stdout","time":4292.699909006,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_flowers102.csv.gz (244000 rows)\n"}
+,{"stream_name":"stdout","time":4292.71734232,"data":"wrote /kaggle/working/summary_all.csv (1392 rows)\n"}
+,{"stream_name":"stdout","time":4292.717612445,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":4292.717624183,"data":"-- vit-b32/flowers102 done in 316.5s\n"}
+,{"stream_name":"stdout","time":4299.346455996,"data":"== vit-b32/caltech101: classes=101 test=2000 pool=4290\n"}
+,{"stream_name":"stdout","time":4307.944967504,"data":"  extracted 2000 images in 8.6s (233 img/s) vit-b32/caltech101 test\n"}
+,{"stream_name":"stdout","time":4325.596173413,"data":"  extracted 4290 images in 17.7s (243 img/s) vit-b32/caltech101 pool\n"}
+,{"stream_name":"stdout","time":4360.21634574,"data":"SKIP incomplete support caltech101 32 0\n"}
+,{"stream_name":"stdout","time":4360.217993669,"data":"SKIP incomplete support caltech101 32 1\n"}
+,{"stream_name":"stdout","time":4360.219574642,"data":"SKIP incomplete support caltech101 32 2\n"}
+,{"stream_name":"stdout","time":4360.221181602,"data":"SKIP incomplete support caltech101 32 3\n"}
+,{"stream_name":"stdout","time":4360.222780202,"data":"SKIP incomplete support caltech101 32 4\n"}
+,{"stream_name":"stdout","time":4360.224357646,"data":"SKIP incomplete support caltech101 32 5\n"}
+,{"stream_name":"stdout","time":4664.957449102,"data":"SKIP coop incomplete support caltech101 32 0\n"}
+,{"stream_name":"stdout","time":4664.959014559,"data":"SKIP coop incomplete support caltech101 32 1\n"}
+,{"stream_name":"stdout","time":4664.960528153,"data":"SKIP coop incomplete support caltech101 32 2\n"}
+,{"stream_name":"stdout","time":4664.96202903,"data":"SKIP coop incomplete support caltech101 32 3\n"}
+,{"stream_name":"stdout","time":4664.963536323,"data":"SKIP coop incomplete support caltech101 32 4\n"}
+,{"stream_name":"stdout","time":4664.965062163,"data":"SKIP coop incomplete support caltech101 32 5\n"}
+,{"stream_name":"stdout","time":4682.496682631,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_caltech101.csv.gz (448000 rows)\n"}
+,{"stream_name":"stdout","time":4682.522107562,"data":"wrote /kaggle/working/summary_all.csv (1616 rows)\n"}
+,{"stream_name":"stdout","time":4682.522391037,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":4682.522402817,"data":"-- vit-b32/caltech101 done in 389.8s\n"}
+,{"stream_name":"stdout","time":4771.198398055,"data":"== vit-b32/gtsrb: classes=43 test=2000 pool=2752\n"}
+,{"stream_name":"stdout","time":4776.764967022,"data":"  extracted 2000 images in 5.6s (359 img/s) vit-b32/gtsrb test\n"}
+,{"stream_name":"stdout","time":4784.329646469,"data":"  extracted 2752 images in 7.6s (364 img/s) vit-b32/gtsrb pool\n"}
+,{"stream_name":"stdout","time":5017.810753349,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_gtsrb.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":5017.839780919,"data":"wrote /kaggle/working/summary_all.csv (1870 rows)\n"}
+,{"stream_name":"stdout","time":5017.840118347,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":5017.840152432,"data":"-- vit-b32/gtsrb done in 335.3s\n"}
+,{"stream_name":"stdout","time":5017.84049456,"data":"downloading imagenette (~1.4 GB)\n"}
+,{"stream_name":"stderr","time":5022.977578916,"data":"/kaggle/src/script.py:154: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":5022.977611753,"data":"  tf.extractall(root)\n"}
+,{"stream_name":"stdout","time":5027.276772509,"data":"== vit-b32/imagenette: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":5037.905175813,"data":"  extracted 2000 images in 10.6s (188 img/s) vit-b32/imagenette test\n"}
+,{"stream_name":"stdout","time":5041.267951112,"data":"  extracted 640 images in 3.4s (190 img/s) vit-b32/imagenette pool\n"}
+,{"stream_name":"stdout","time":5109.174116551,"data":"wrote /kaggle/working/predictions/predictions_vit-b32_imagenette.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":5109.204177065,"data":"wrote /kaggle/working/summary_all.csv (2124 rows)\n"}
+,{"stream_name":"stdout","time":5109.204537705,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":5109.204552719,"data":"-- vit-b32/imagenette done in 91.4s\n"}
+,{"stream_name":"stdout","time":5109.315811114,"data":"=== backbone vit-b16 (openai/clip-vit-base-patch16) on ['cifar10', 'cifar100', 'dtd', 'eurosat', 'pets', 'flowers102', 'caltech101', 'gtsrb', 'imagenette']\n"}
+,{"stream_name":"stdout","time":5115.835577685,"data":"  model loaded in 6.5s, projection dim 512\n"}
+,{"stream_name":"stdout","time":5117.688747636,"data":"== vit-b16/cifar10: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":5126.843775763,"data":"  extracted 2000 images in 9.2s (218 img/s) vit-b16/cifar10 test\n"}
+,{"stream_name":"stdout","time":5129.768977354,"data":"  extracted 640 images in 2.9s (219 img/s) vit-b16/cifar10 pool\n"}
+,{"stream_name":"stdout","time":5196.639326853,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_cifar10.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":5196.670352521,"data":"wrote /kaggle/working/summary_all.csv (2378 rows)\n"}
+,{"stream_name":"stdout","time":5196.670780696,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":5196.670794356,"data":"-- vit-b16/cifar10 done in 80.8s\n"}
+,{"stream_name":"stdout","time":5198.428021883,"data":"== vit-b16/cifar100: classes=100 test=2000 pool=6400\n"}
+,{"stream_name":"stdout","time":5207.594600466,"data":"  extracted 2000 images in 9.2s (218 img/s) vit-b16/cifar100 test\n"}
+,{"stream_name":"stdout","time":5237.318185687,"data":"  extracted 6400 images in 29.7s (215 img/s) vit-b16/cifar100 pool\n"}
+,{"stream_name":"stdout","time":5697.303355742,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_cifar100.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":5697.336092954,"data":"wrote /kaggle/working/summary_all.csv (2632 rows)\n"}
+,{"stream_name":"stdout","time":5697.336515904,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":5697.336535143,"data":"-- vit-b16/cifar100 done in 500.7s\n"}
+,{"stream_name":"stdout","time":5697.349455035,"data":"== vit-b16/dtd: classes=47 test=1880 pool=1880\n"}
+,{"stream_name":"stdout","time":5715.215845103,"data":"  extracted 1880 images in 17.9s (105 img/s) vit-b16/dtd test\n"}
+,{"stream_name":"stdout","time":5733.845613361,"data":"  extracted 1880 images in 18.6s (101 img/s) vit-b16/dtd pool\n"}
+,{"stream_name":"stdout","time":5952.307473751,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_dtd.csv.gz (477520 rows)\n"}
+,{"stream_name":"stdout","time":5952.338960526,"data":"wrote /kaggle/working/summary_all.csv (2886 rows)\n"}
+,{"stream_name":"stdout","time":5952.339332456,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":5952.339348051,"data":"-- vit-b16/dtd done in 255.0s\n"}
+,{"stream_name":"stdout","time":5952.447451388,"data":"== vit-b16/eurosat: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":5962.503746889,"data":"  extracted 2000 images in 10.1s (199 img/s) vit-b16/eurosat test\n"}
+,{"stream_name":"stdout","time":5965.759628001,"data":"  extracted 640 images in 3.3s (197 img/s) vit-b16/eurosat pool\n"}
+,{"stream_name":"stdout","time":6034.373864616,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_eurosat.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":6034.409003245,"data":"wrote /kaggle/working/summary_all.csv (3140 rows)\n"}
+,{"stream_name":"stdout","time":6034.409393983,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":6034.40940682,"data":"-- vit-b16/eurosat done in 82.1s\n"}
+,{"stream_name":"stdout","time":6034.4409971,"data":"== vit-b16/pets: classes=37 test=2000 pool=2368\n"}
+,{"stream_name":"stdout","time":6052.205154493,"data":"  extracted 2000 images in 17.8s (113 img/s) vit-b16/pets test\n"}
+,{"stream_name":"stdout","time":6072.998041126,"data":"  extracted 2368 images in 20.8s (114 img/s) vit-b16/pets pool\n"}
+,{"stream_name":"stdout","time":6253.064051963,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_pets.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":6253.107237938,"data":"wrote /kaggle/working/summary_all.csv (3394 rows)\n"}
+,{"stream_name":"stdout","time":6253.107764772,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":6253.107802339,"data":"-- vit-b16/pets done in 218.7s\n"}
+,{"stream_name":"stdout","time":6253.125789109,"data":"flowers102: using embedded official names, e.g. ['pink primrose', 'hard-leaved pocket orchid', 'canterbury bells']\n"}
+,{"stream_name":"stdout","time":6253.134490567,"data":"== vit-b16/flowers102: classes=102 test=2000 pool=1020\n"}
+,{"stream_name":"stdout","time":6273.657142653,"data":"  extracted 2000 images in 20.5s (97 img/s) vit-b16/flowers102 test\n"}
+,{"stream_name":"stdout","time":6284.052951176,"data":"  extracted 1020 images in 10.4s (98 img/s) vit-b16/flowers102 pool\n"}
+,{"stream_name":"stdout","time":6304.006746725,"data":"SKIP incomplete support flowers102 16 0\n"}
+,{"stream_name":"stdout","time":6304.006953749,"data":"SKIP incomplete support flowers102 16 1\n"}
+,{"stream_name":"stdout","time":6304.007140749,"data":"SKIP incomplete support flowers102 16 2\n"}
+,{"stream_name":"stdout","time":6304.007351313,"data":"SKIP incomplete support flowers102 16 3\n"}
+,{"stream_name":"stdout","time":6304.007463611,"data":"SKIP incomplete support flowers102 16 4\n"}
+,{"stream_name":"stdout","time":6304.010249262,"data":"SKIP incomplete support flowers102 16 5\n"}
+,{"stream_name":"stdout","time":6304.010269451,"data":"SKIP incomplete support flowers102 32 0\n"}
+,{"stream_name":"stdout","time":6304.01027464,"data":"SKIP incomplete support flowers102 32 1\n"}
+,{"stream_name":"stdout","time":6304.010279242,"data":"SKIP incomplete support flowers102 32 2\n"}
+,{"stream_name":"stdout","time":6304.010283811,"data":"SKIP incomplete support flowers102 32 3\n"}
+,{"stream_name":"stdout","time":6304.010288352,"data":"SKIP incomplete support flowers102 32 4\n"}
+,{"stream_name":"stdout","time":6304.010308722,"data":"SKIP incomplete support flowers102 32 5\n"}
+,{"stream_name":"stdout","time":6555.248244327,"data":"SKIP coop incomplete support flowers102 16 0\n"}
+,{"stream_name":"stdout","time":6555.24829364,"data":"SKIP coop incomplete support flowers102 16 1\n"}
+,{"stream_name":"stdout","time":6555.248300251,"data":"SKIP coop incomplete support flowers102 16 2\n"}
+,{"stream_name":"stdout","time":6555.248305324,"data":"SKIP coop incomplete support flowers102 16 3\n"}
+,{"stream_name":"stdout","time":6555.248309944,"data":"SKIP coop incomplete support flowers102 16 4\n"}
+,{"stream_name":"stdout","time":6555.248314239,"data":"SKIP coop incomplete support flowers102 16 5\n"}
+,{"stream_name":"stdout","time":6555.248318676,"data":"SKIP coop incomplete support flowers102 32 0\n"}
+,{"stream_name":"stdout","time":6555.248323609,"data":"SKIP coop incomplete support flowers102 32 1\n"}
+,{"stream_name":"stdout","time":6555.248328292,"data":"SKIP coop incomplete support flowers102 32 2\n"}
+,{"stream_name":"stdout","time":6555.248344833,"data":"SKIP coop incomplete support flowers102 32 3\n"}
+,{"stream_name":"stdout","time":6555.248350449,"data":"SKIP coop incomplete support flowers102 32 4\n"}
+,{"stream_name":"stdout","time":6555.248355185,"data":"SKIP coop incomplete support flowers102 32 5\n"}
+,{"stream_name":"stdout","time":6555.248359437,"data":"SKIP ablations: support per class \u003c 16 flowers102 0\n"}
+,{"stream_name":"stdout","time":6555.248364066,"data":"SKIP ablations: support per class \u003c 16 flowers102 1\n"}
+,{"stream_name":"stdout","time":6555.248368658,"data":"SKIP ablations: support per class \u003c 16 flowers102 2\n"}
+,{"stream_name":"stdout","time":6555.248380665,"data":"SKIP ablations: support per class \u003c 16 flowers102 3\n"}
+,{"stream_name":"stdout","time":6555.248452583,"data":"SKIP ablations: support per class \u003c 16 flowers102 4\n"}
+,{"stream_name":"stdout","time":6555.248462105,"data":"SKIP ablations: support per class \u003c 16 flowers102 5\n"}
+,{"stream_name":"stdout","time":6555.248466696,"data":"SKIP pool ablation flowers102 16 0\n"}
+,{"stream_name":"stdout","time":6555.248494496,"data":"SKIP pool ablation flowers102 16 1\n"}
+,{"stream_name":"stdout","time":6555.24853857,"data":"SKIP pool ablation flowers102 16 2\n"}
+,{"stream_name":"stdout","time":6555.248561684,"data":"SKIP pool ablation flowers102 16 3\n"}
+,{"stream_name":"stdout","time":6555.248565734,"data":"SKIP pool ablation flowers102 16 4\n"}
+,{"stream_name":"stdout","time":6555.248569836,"data":"SKIP pool ablation flowers102 16 5\n"}
+,{"stream_name":"stdout","time":6555.248573418,"data":"SKIP pool ablation flowers102 32 0\n"}
+,{"stream_name":"stdout","time":6555.248585032,"data":"SKIP pool ablation flowers102 32 1\n"}
+,{"stream_name":"stdout","time":6555.2485894,"data":"SKIP pool ablation flowers102 32 2\n"}
+,{"stream_name":"stdout","time":6555.248601415,"data":"SKIP pool ablation flowers102 32 3\n"}
+,{"stream_name":"stdout","time":6555.248701745,"data":"SKIP pool ablation flowers102 32 4\n"}
+,{"stream_name":"stdout","time":6555.248715715,"data":"SKIP pool ablation flowers102 32 5\n"}
+,{"stream_name":"stdout","time":6556.362708093,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_flowers102.csv.gz (244000 rows)\n"}
+,{"stream_name":"stdout","time":6556.388027993,"data":"wrote /kaggle/working/summary_all.csv (3516 rows)\n"}
+,{"stream_name":"stdout","time":6556.388519406,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":6556.388535831,"data":"-- vit-b16/flowers102 done in 303.3s\n"}
+,{"stream_name":"stdout","time":6556.405158679,"data":"== vit-b16/caltech101: classes=101 test=2000 pool=4290\n"}
+,{"stream_name":"stdout","time":6568.968306381,"data":"  extracted 2000 images in 12.6s (159 img/s) vit-b16/caltech101 test\n"}
+,{"stream_name":"stdout","time":6595.983534786,"data":"  extracted 4290 images in 27.0s (159 img/s) vit-b16/caltech101 pool\n"}
+,{"stream_name":"stdout","time":6629.637896989,"data":"SKIP incomplete support caltech101 32 0\n"}
+,{"stream_name":"stdout","time":6629.639635839,"data":"SKIP incomplete support caltech101 32 1\n"}
+,{"stream_name":"stdout","time":6629.641216627,"data":"SKIP incomplete support caltech101 32 2\n"}
+,{"stream_name":"stdout","time":6629.642779257,"data":"SKIP incomplete support caltech101 32 3\n"}
+,{"stream_name":"stdout","time":6629.64449026,"data":"SKIP incomplete support caltech101 32 4\n"}
+,{"stream_name":"stdout","time":6629.646183775,"data":"SKIP incomplete support caltech101 32 5\n"}
+,{"stream_name":"stdout","time":6935.288040872,"data":"SKIP coop incomplete support caltech101 32 0\n"}
+,{"stream_name":"stdout","time":6935.289502438,"data":"SKIP coop incomplete support caltech101 32 1\n"}
+,{"stream_name":"stdout","time":6935.291012791,"data":"SKIP coop incomplete support caltech101 32 2\n"}
+,{"stream_name":"stdout","time":6935.292482615,"data":"SKIP coop incomplete support caltech101 32 3\n"}
+,{"stream_name":"stdout","time":6935.293921881,"data":"SKIP coop incomplete support caltech101 32 4\n"}
+,{"stream_name":"stdout","time":6935.295364646,"data":"SKIP coop incomplete support caltech101 32 5\n"}
+,{"stream_name":"stdout","time":6952.843153,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_caltech101.csv.gz (448000 rows)\n"}
+,{"stream_name":"stdout","time":6952.878631636,"data":"wrote /kaggle/working/summary_all.csv (3740 rows)\n"}
+,{"stream_name":"stdout","time":6952.87925067,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":6952.879269765,"data":"-- vit-b16/caltech101 done in 396.5s\n"}
+,{"stream_name":"stdout","time":7005.445271394,"data":"== vit-b16/gtsrb: classes=43 test=2000 pool=2752\n"}
+,{"stream_name":"stdout","time":7015.30662981,"data":"  extracted 2000 images in 9.9s (203 img/s) vit-b16/gtsrb test\n"}
+,{"stream_name":"stdout","time":7029.232351767,"data":"  extracted 2752 images in 13.9s (198 img/s) vit-b16/gtsrb pool\n"}
+,{"stream_name":"stdout","time":7262.966338995,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_gtsrb.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":7263.004437591,"data":"wrote /kaggle/working/summary_all.csv (3994 rows)\n"}
+,{"stream_name":"stdout","time":7263.004893383,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":7263.004907403,"data":"-- vit-b16/gtsrb done in 310.1s\n"}
+,{"stream_name":"stdout","time":7263.03352986,"data":"== vit-b16/imagenette: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":7277.82906852,"data":"  extracted 2000 images in 14.8s (135 img/s) vit-b16/imagenette test\n"}
+,{"stream_name":"stdout","time":7282.574590415,"data":"  extracted 640 images in 4.7s (135 img/s) vit-b16/imagenette pool\n"}
+,{"stream_name":"stdout","time":7349.875374923,"data":"wrote /kaggle/working/predictions/predictions_vit-b16_imagenette.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":7349.914665422,"data":"wrote /kaggle/working/summary_all.csv (4248 rows)\n"}
+,{"stream_name":"stdout","time":7349.915051,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":7349.915064961,"data":"-- vit-b16/imagenette done in 86.9s\n"}
+,{"stream_name":"stdout","time":7349.980782435,"data":"=== backbone vit-l14 (openai/clip-vit-large-patch14) on ['cifar100', 'eurosat']\n"}
+,{"stream_name":"stdout","time":7363.241313958,"data":"  model loaded in 13.3s, projection dim 768\n"}
+,{"stream_name":"stdout","time":7365.069304042,"data":"== vit-l14/cifar100: classes=100 test=2000 pool=6400\n"}
+,{"stream_name":"stdout","time":7392.486755358,"data":"  extracted 2000 images in 27.4s (73 img/s) vit-l14/cifar100 test\n"}
+,{"stream_name":"stdout","time":7484.997292672,"data":"  extracted 6400 images in 92.5s (69 img/s) vit-l14/cifar100 pool\n"}
+,{"stream_name":"stdout","time":8340.628105451,"data":"wrote /kaggle/working/predictions/predictions_vit-l14_cifar100.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":8340.669785341,"data":"wrote /kaggle/working/summary_all.csv (4502 rows)\n"}
+,{"stream_name":"stdout","time":8340.670351814,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":8340.670367095,"data":"-- vit-l14/cifar100 done in 977.4s\n"}
+,{"stream_name":"stdout","time":8340.780404013,"data":"== vit-l14/eurosat: classes=10 test=2000 pool=640\n"}
+,{"stream_name":"stdout","time":8370.112235239,"data":"  extracted 2000 images in 29.3s (68 img/s) vit-l14/eurosat test\n"}
+,{"stream_name":"stdout","time":8380.083461898,"data":"  extracted 640 images in 10.0s (64 img/s) vit-l14/eurosat pool\n"}
+,{"stream_name":"stdout","time":8497.510637504,"data":"wrote /kaggle/working/predictions/predictions_vit-l14_eurosat.csv.gz (508000 rows)\n"}
+,{"stream_name":"stdout","time":8497.552834221,"data":"wrote /kaggle/working/summary_all.csv (4756 rows)\n"}
+,{"stream_name":"stdout","time":8497.553406944,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":8497.553424016,"data":"-- vit-l14/eurosat done in 156.9s\n"}
+,{"stream_name":"stdout","time":8497.693101991,"data":"wrote /kaggle/working/summary_all.csv (4756 rows)\n"}
+,{"stream_name":"stdout","time":8497.69361729,"data":"wrote /kaggle/working/timing.csv\n"}
+,{"stream_name":"stdout","time":8497.693897907,"data":"ALL DONE in 8462.2s\n"}
+,{"stream_name":"stderr","time":8506.42896865,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8506.429001313,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8506.686556189,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8506.686598231,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8507.483912338,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8508.722286296,"data":"[NbConvertApp] Writing 468279 bytes to __results__.html\n"}
+]
